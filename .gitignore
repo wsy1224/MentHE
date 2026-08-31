@@ -1,0 +1,35 @@
+# --- C/C++ build artifacts ---
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# --- Repo-local executables (Makefile outputs) ---
+/main_amortized
+/bench_*
+/test_*
+
+# --- Debug / profiling / coverage ---
+*.dSYM/
+*.profraw
+*.profdata
+*.gcda
+*.gcno
+*.gcov
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# --- Third-party build dirs ---
+src/third-party/fftw3/build/
+src/third-party/fftw3/build-local/
