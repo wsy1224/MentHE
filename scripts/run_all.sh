@@ -52,12 +52,12 @@ run_case "3329 dense / rho=2" \
   env FFT64_LIMB_BITS=38 \
   ./main_amortized \
     --N 3329 --h 1664 --sigma 1.0 --l2 4 \
-    --L0 4 --base_bit0 13 --L1 2 --base_bit1 11 \
+    --L0 4 --base_bit0 13 --L1 2 --base_bit1 12 \
     --rlk_length 4 --rlk_base_bit 13 \
     --rlk_l2_length 4 --rlk_l2_base_bit 13 \
     --atk_l1_length 4 --atk_l1_base_bit 13 \
-    --atk_l2_length 1 --atk_l2_base_bit 20 \
-    --atk_l3_length 1 --atk_l3_base_bit 20 \
+    --atk_l2_length 1 --atk_l2_base_bit 22 \
+    --atk_l3_length 1 --atk_l3_base_bit 22 \
     --layer1_fft_split_count 0 --layer2_fft_split_count 1 --layer3_fft_split_count 0 \
     --use_three_layer 0 --stage0_q0_bits 128 \
     --three_layer_l1 3 --three_layer_l2 4 --three_layer_prefix_stage1 0 \
@@ -68,11 +68,11 @@ run_case "3329 dense / rho=3" \
   env FFT64_LIMB_BITS=38 FFT128_LIMB_PLAN=36,24,24 \
   ./main_amortized \
     --N 3329 --h 1664 --sigma 1.0 --l2 3 \
-    --L0 4 --base_bit0 17 --L1 3 --base_bit1 14 --L2 4 --base_bit2 5 \
+    --L0 4 --base_bit0 17 --L1 3 --base_bit1 14 --L2 4 --base_bit2 6 \
     --rlk_length 4 --rlk_base_bit 17 \
     --rlk_l2_length 3 --rlk_l2_base_bit 14 \
     --atk_l1_length 4 --atk_l1_base_bit 17 \
-    --atk_l2_length 3 --atk_l2_base_bit 16 \
+    --atk_l2_length 3 --atk_l2_base_bit 14 \
     --atk_l3_length 2 --atk_l3_base_bit 12 \
     --layer1_fft_split_count 0 --layer2_fft_split_count 0 --layer3_fft_split_count 1 \
     --use_three_layer 1 --stage0_q0_bits 84 \
@@ -84,7 +84,7 @@ run_case "3329 sparse / rho=2" \
   env FFT64_LIMB_BITS=38 \
   ./main_amortized \
     --N 3329 --h 100 --sigma 0.5 --l2 4 \
-    --L0 3 --base_bit0 15 --L1 2 --base_bit1 11 \
+    --L0 3 --base_bit0 15 --L1 2 --base_bit1 12 \
     --rlk_length 3 --rlk_base_bit 16 \
     --rlk_l2_length 3 --rlk_l2_base_bit 15 \
     --atk_l1_length 3 --atk_l1_base_bit 15 \
@@ -100,12 +100,12 @@ run_case "3329 sparse / rho=3" \
   env FFT64_LIMB_BITS=38 FFT128_LIMB_PLAN=32,24,24 \
   ./main_amortized \
     --N 3329 --h 180 --sigma 0.5 --l2 3 \
-    --L0 4 --base_bit0 16 --L1 3 --base_bit1 13 --L2 3 --base_bit2 6 \
+    --L0 4 --base_bit0 16 --L1 3 --base_bit1 13 --L2 3 --base_bit2 7 \
     --rlk_length 4 --rlk_base_bit 16 \
     --rlk_l2_length 3 --rlk_l2_base_bit 13 \
     --atk_l1_length 4 --atk_l1_base_bit 16 \
     --atk_l2_length 3 --atk_l2_base_bit 14 \
-    --atk_l3_length 3 --atk_l3_base_bit 6 \
+    --atk_l3_length 3 --atk_l3_base_bit 10 \
     --layer1_fft_split_count 0 --layer2_fft_split_count 0 --layer3_fft_split_count 1 \
     --use_three_layer 1 --stage0_q0_bits 80 \
     --three_layer_l1 3 --three_layer_l2 4 --three_layer_prefix_stage1 1 \
@@ -116,7 +116,7 @@ run_case "7681 dense / rho=2" \
   env FFT64_LIMB_BITS=38 \
   ./main_amortized \
     --N 7681 --h 3840 --sigma 1.0 --l2 4 \
-    --L0 4 --base_bit0 13 --L1 3 --base_bit1 8 \
+    --L0 4 --base_bit0 13 --L1 3 --base_bit1 9 \
     --rlk_length 4 --rlk_base_bit 13 \
     --rlk_l2_length 4 --rlk_l2_base_bit 13 \
     --atk_l1_length 4 --atk_l1_base_bit 13 \
@@ -132,7 +132,7 @@ run_case "7681 dense / rho=3" \
   env FFT64_LIMB_BITS=38 FFT128_LIMB_PLAN=28,18,18,18,18 \
   ./main_amortized \
     --N 7681 --h 3840 --sigma 1.0 --l2 2 \
-    --L0 3 --base_bit0 24 --L1 3 --base_bit1 15 --L2 4 --base_bit2 5 \
+    --L0 3 --base_bit0 24 --L1 3 --base_bit1 15 --L2 4 --base_bit2 6 \
     --rlk_length 3 --rlk_base_bit 24 \
     --rlk_l2_length 5 --rlk_l2_base_bit 10 \
     --atk_l1_length 3 --atk_l1_base_bit 24 \
@@ -164,7 +164,7 @@ run_case "7681 sparse / rho=3" \
   env FFT64_LIMB_BITS=38 FFT128_LIMB_PLAN=18,18,18,18,16 \
   ./main_amortized \
     --N 7681 --h 60 --sigma 0.5 --l2 2 \
-    --L0 3 --base_bit0 21 --L1 3 --base_bit1 14 --L2 2 --base_bit2 9 \
+    --L0 3 --base_bit0 21 --L1 3 --base_bit1 14 --L2 2 --base_bit2 10 \
     --rlk_length 3 --rlk_base_bit 21 \
     --rlk_l2_length 3 --rlk_l2_base_bit 14 \
     --atk_l1_length 3 --atk_l1_base_bit 21 \
@@ -180,7 +180,7 @@ run_case "15361 dense / rho=2" \
   env FFT64_LIMB_BITS=38 \
   ./main_amortized \
     --N 15361 --h 7680 --sigma 0.71 --l2 4 \
-    --L0 4 --base_bit0 13 --L1 3 --base_bit1 7 \
+    --L0 4 --base_bit0 13 --L1 3 --base_bit1 9 \
     --rlk_length 4 --rlk_base_bit 13 \
     --rlk_l2_length 3 --rlk_l2_base_bit 15 \
     --atk_l1_length 4 --atk_l1_base_bit 13 \
@@ -196,7 +196,7 @@ run_case "15361 dense / rho=3" \
   env FFT64_LIMB_BITS=38 FFT128_LIMB_PLAN=22,16,16,16,15,15 \
   ./main_amortized \
     --N 15361 --h 7680 --sigma 0.71 --l2 2 \
-    --L0 3 --base_bit0 25 --L1 4 --base_bit1 12 --L2 4 --base_bit2 5 \
+    --L0 3 --base_bit0 25 --L1 4 --base_bit1 12 --L2 4 --base_bit2 7 \
     --rlk_length 3 --rlk_base_bit 25 \
     --rlk_l2_length 4 --rlk_l2_base_bit 12 \
     --atk_l1_length 3 --atk_l1_base_bit 25 \
@@ -213,9 +213,9 @@ run_case "15361 sparse / rho=2" \
   ./main_amortized \
     --N 15361 --h 30 --sigma 0.5 --l2 4 \
     --L0 3 --base_bit0 15 --L1 2 --base_bit1 11 \
-    --rlk_length 3 --rlk_base_bit 16 \
+    --rlk_length 3 --rlk_base_bit 15 \
     --rlk_l2_length 3 --rlk_l2_base_bit 15 \
-    --atk_l1_length 3 --atk_l1_base_bit 16 \
+    --atk_l1_length 3 --atk_l1_base_bit 15 \
     --atk_l2_length 2 --atk_l2_base_bit 12 \
     --atk_l3_length 2 --atk_l3_base_bit 10 \
     --layer1_fft_split_count 0 --layer2_fft_split_count 1 --layer3_fft_split_count 0 \
@@ -228,7 +228,7 @@ run_case "15361 sparse / rho=3" \
   env FFT64_LIMB_BITS=38 FFT128_LIMB_PLAN=18,18,18,18,16 \
   ./main_amortized \
     --N 15361 --h 40 --sigma 0.5 --l2 2 \
-    --L0 3 --base_bit0 21 --L1 3 --base_bit1 13 --L2 2 --base_bit2 9 \
+    --L0 3 --base_bit0 21 --L1 3 --base_bit1 13 --L2 2 --base_bit2 10 \
     --rlk_length 3 --rlk_base_bit 21 \
     --rlk_l2_length 3 --rlk_l2_base_bit 14 \
     --atk_l1_length 3 --atk_l1_base_bit 21 \
